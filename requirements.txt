@@ -1,0 +1,9 @@
+flask
+ultralytics
+opencv-python
+pillow
+numpy
+torch
+tensorflow
+tensorflow-hub
+gunicorn

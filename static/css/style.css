@@ -1,0 +1,12 @@
+body{ font-family: Arial, sans-serif; background:#f7f7f7; }
+.container{ max-width:900px; margin:30px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+.controls{ margin-bottom:12px; }
+#outImage{ max-width:100%; border:1px solid #ddd; }
+
+img {
+    width: 80%; 
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
